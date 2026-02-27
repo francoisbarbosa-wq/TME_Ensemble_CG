@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+catboost_info/
+data/
+runs/
+results/
+notebooks/
+script_/
+outros/
+artigos_/
